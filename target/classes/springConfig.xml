@@ -1,0 +1,54 @@
+
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:context="http://www.springframework.org/schema/context"
+    xsi:schemaLocation="http://www.springframework.org/schema/beans
+    http://www.springframework.org/schema/beans/spring-beans-3.0.xsd
+    http://www.springframework.org/schema/context
+    http://www.springframework.org/schema/context/spring-context-3.0.xsd">
+
+    <context:annotation-config></context:annotation-config>
+	
+<!--  	
+	<bean id="cust" class="com.demo.Customer">
+		<constructor-arg name="cusid" value="222"></constructor-arg>
+		<constructor-arg name="cusName" value="keerthi"></constructor-arg>
+		<constructor-arg name="cusMobile" value="7894563210"></constructor-arg>
+		<constructor-arg name="cusadd" value="kochi"></constructor-arg>	
+	</bean>
+	
+	<bean id="items" class="com.demo.Item">
+		<constructor-arg name="itemId" value="101"></constructor-arg>
+		<constructor-arg name="itemName" value="laptop"></constructor-arg>
+		<constructor-arg name="itemPrice" value="45899"></constructor-arg>
+	</bean>
+	
+	<bean id="order" class="com.demo.Order">
+		<constructor-arg name="orderId" value="456"></constructor-arg>
+		<constructor-arg name="orderName" value="Electronic"></constructor-arg>
+		<constructor-arg name="customer" ref="cust"></constructor-arg>
+		<constructor-arg name="item" ref="items"></constructor-arg>
+	
+	</bean>
+-->	
+	
+	<bean id="add" class="com.demo.Address">
+		<property name="hnum" value="660"></property>
+		<property name="street" value="ngocolony"></property>
+		<property name="state" value="telangana"></property>
+		<property name="pincode" value="500070"></property>
+	</bean>
+	
+	<bean id="emp" class="com.demo.Employee">
+		<property name="empid" value="222"></property>
+		<property name="empname" value="keerthi"></property>
+		<property name="empsal" value="4000"></property>
+		<property name="address" ref="add"></property>
+	</bean>
+	
+	
+	
+	
+</beans>
+
